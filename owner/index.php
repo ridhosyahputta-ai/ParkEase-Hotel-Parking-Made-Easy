@@ -62,6 +62,12 @@ $transaksi = mysqli_query($conn, "SELECT t.*, k.plat_nomor, k.jenis_kendaraan, k
             <a href="index.php" class="btn btn-secondary">Reset</a>
         </div>
     </form>
+    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 14px;">
+        <span style="font-size: 13px; font-weight: 600; color: #64748b;">Preset Cepat:</span>
+        <a href="index.php?tanggal_awal=<?= date('Y-m-d'); ?>&tanggal_akhir=<?= date('Y-m-d'); ?>" class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">Harian</a>
+        <a href="index.php?tanggal_awal=<?= date('Y-m-01'); ?>&tanggal_akhir=<?= date('Y-m-t'); ?>" class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">Bulanan</a>
+        <a href="index.php?tanggal_awal=<?= date('Y-01-01'); ?>&tanggal_akhir=<?= date('Y-12-31'); ?>" class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">Tahunan</a>
+    </div>
 </div>
 
 <div class="stats-grid">
